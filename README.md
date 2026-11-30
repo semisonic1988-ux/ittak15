@@ -28,6 +28,14 @@
 | `icons/` | 앱 아이콘 192·512·maskable·apple-touch 180 |
 | `favicon.svg` | 브라우저 탭 아이콘 |
 
+## 배포
+
+- GitHub Pages가 **`gh-pages` 브랜치(/(root))** 를 배포 소스로 사용합니다. (GitHub Pages → Settings → Pages)
+- 고칠 때는 `main`과 `gh-pages` 두 브랜치에 함께 올려 주세요. `main`만 올리면 사이트에는 반영되지 않습니다.
+  ```bash
+  git push origin main gh-pages   # 또는 main을 gh-pages로 fast-forward 후 push
+  ```
+
 ## 참고
 
 - 실제 결제·로그인·데이터 저장은 없습니다. 화면과 상호작용(루틴 완료, 학습지 옵션 변경, 모달, 잠금 토글)만 동작하는 **프로토타입**입니다.
